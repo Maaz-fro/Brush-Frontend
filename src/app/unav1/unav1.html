@@ -1,0 +1,34 @@
+<nav class=" text-red-800 font-black text-sm space-x-6 bg-white   px-6 py-3 flex justify-between items-center "> 
+  <!-- Logo -->
+  <!-- <div a routerLink="/" class="hover:text-yellow-400 text-2xl font-bold">{{ title }}</div> -->
+  <div>
+  <a routerLink="/home">
+  <img [src]="logo" alt="Logo" class="w-13 rounded-sm" />
+  </a>
+</div>
+
+    <!-- <span class="flex items-center space-x-2">
+    
+    <img src="assets/image/off4.png" 
+         alt="pics" 
+         class="w-40 h-15 rounded-full ml-20 left-right" />
+  </span> -->
+
+
+  <!-- Links -->
+  <ul class="flex gap-6">
+    
+    <li><a routerLink="/home" class="hover:text-yellow-400 font-bold">Home</a></li>
+    <!-- <li><a routerLink="/products" class="hover:text-yellow-400 font-bold">Products</a></li> -->
+    <li><a routerLink="/cart" class="hover:text-yellow-400 font-bold">Cart</a></li>
+    <li><a routerLink="/about" class="hover:text-yellow-400 font-bold">About</a></li>
+   </ul>
+</nav>
+
+<!-- <nav class="flex justify-center space-x-6 bg-white shadow-md py-4">
+  <a routerLink="/" routerLinkActive="text-blue-500 font-bold">Home</a>
+  <a routerLink="/products" routerLinkActive="text-blue-500 font-bold">Products</a>
+  <a routerLink="/about" routerLinkActive="text-blue-500 font-bold">About</a>
+  <a routerLink="/contact" routerLinkActive="text-blue-500 font-bold">Contact</a>
+</nav>
+ -->

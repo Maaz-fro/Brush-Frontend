@@ -1,0 +1,9 @@
+ .left-right {
+      animation: leftRight 2s linear infinite;
+    }
+
+    @keyframes leftRight {
+      0%   { transform: translateX(0); }
+      50%  { transform: translateX(40px); }  /* move right */
+      100% { transform: translateX(0); }     /* back to start */
+    }

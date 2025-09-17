@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+</head>
+<body>
+  <app-unnavbar class="fixed top-0 left-0  w-full "></app-unnavbar>
+<!-- <img src="assets/images/hero.png" alt="Banner 1"> -->
+<!-- <div class="hero-section">
+  <h1>Welcome</h1>
+</div> -->
+<!-- <div class="hero-image"></div> -->
+ <!-- <h1>colgate </h1> -->
+
+<div class="products">
+  <h2>Colgate Tooth Brush </h2>
+  <div class="product-list">
+    <div class="product-card" *ngFor="let p of products">
+      <img [src]="p.image" [alt]="p.name">
+      <p class="ooo">{{ p.name }}</p>
+      <p class="price">Rs.{{ p.price }}</p>
+      <button (click)="addToCart(p)">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
